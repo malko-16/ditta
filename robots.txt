@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://[UTENTE].github.io/[REPO]/sitemap.xml

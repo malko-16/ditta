@@ -1,0 +1,34 @@
+:root{--testo:#24211e;--fondo:#fff;--muro:#ecebe7;--ocra:#f2b318;--mattone:#8c3218;--verde:#17603a}
+*{box-sizing:border-box}
+body{margin:0;font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--testo);background:var(--fondo);padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+.box{max-width:60rem;margin:auto;padding:0 1.1rem}
+a{color:var(--mattone)}
+a:focus-visible{outline:3px solid var(--mattone);outline-offset:3px}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:850;letter-spacing:-.02em;margin:0 0 .6rem}
+h2{font-size:1.5rem;margin:2.5rem 0 .75rem}
+p{max-width:65ch}
+.testa{border-bottom:6px solid var(--testo)}
+.marchio{display:block;padding-top:.8rem;font-weight:800;font-size:1.25rem;color:var(--testo);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;column-gap:1.1rem}
+nav a{padding:.6rem 0;color:var(--testo);text-decoration:none;font-weight:600}
+nav a[aria-current]{box-shadow:inset 0 -4px var(--ocra)}
+.apertura{background:var(--ocra);padding:2rem 0}
+.lead{font-size:1.2rem}
+.numero{margin:0;font-size:clamp(1.8rem,8vw,3rem);font-weight:850}
+.numero a{color:var(--testo);text-decoration:none;white-space:nowrap}
+.azioni{display:flex;flex-wrap:wrap;gap:.75rem;max-width:none}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;padding:.6rem 1.3rem;border-radius:6px;font-weight:750;text-decoration:none;text-align:center;color:#fff}
+.call{background:var(--testo)}.wa{background:var(--verde)}
+.foto{margin:1.5rem 0 0;aspect-ratio:16/10;max-height:420px;width:100%;background:repeating-linear-gradient(135deg,var(--muro) 0 18px,#e3e1dc 18px 36px);overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.servizi{display:grid;gap:0 2rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.servizi a{display:block;border-top:4px solid var(--testo);padding:.5rem 0;color:var(--testo);text-decoration:none}
+.servizi h3{margin:.4rem 0;color:var(--mattone);text-decoration:underline}
+.lavori{padding-left:1.2rem}.lavori li{margin-bottom:.6rem}
+.contatto{background:var(--muro);margin:3rem 0;padding:0 1.2rem .5rem}
+.contatto h2{padding-top:1.2rem}
+footer{background:var(--testo);color:#fff;padding:1.5rem 0}
+footer a{color:#fff;display:inline-block;margin-right:.6rem}
+.barra{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem .6rem calc(.6rem + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #bbb}
+@media(min-width:48rem){body{padding-bottom:0}.barra{display:none}.testa .box{display:flex;justify-content:space-between;align-items:center}.marchio{padding:.8rem 0}}
